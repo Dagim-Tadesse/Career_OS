@@ -1,0 +1,7 @@
+{
+  "app_name": "Career OS Prototype",
+  "version": "1.0",
+  "host": "127.0.0.1",
+  "port": 8000,
+  "db_path": "src/data/db.json"
+}

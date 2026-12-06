@@ -1,0 +1,2 @@
+# Career OS Dependencies (COS-CFG-004)
+# Python 3.10+ standard library only (no third-party packages required).

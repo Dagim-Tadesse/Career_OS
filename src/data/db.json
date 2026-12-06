@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "users": [
+    {
+      "id": "usr-001",
+      "name": "Demo Job Seeker",
+      "email": "demo@careeros.local",
+      "password": "demo123"
+    }
+  ],
+  "profiles": {
+    "usr-001": {
+      "full_name": "Demo Job Seeker",
+      "headline": "Junior Software Engineer",
+      "summary": "Software engineering graduate experienced in building web prototypes, REST APIs, and structured documentation using Python, JavaScript, and Git.",
+      "skills": [
+        "Python",
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "Git",
+        "GitHub",
+        "REST API",
+        "JSON",
+        "SQL",
+        "Testing"
+      ],
+      "experience": [
+        {
+          "role": "Software Engineering Intern",
+          "org": "Campus Innovation Lab",
+          "period": "2025",
+          "highlights": [
+            "Built internal web tools with Python, HTML, CSS, and JavaScript.",
+            "Collaborated using Git feature branches and peer-reviewed pull requests.",
+            "Designed JSON data schemas and automated smoke tests."
+          ]
+        }
+      ],
+      "education": "B.Sc. in Software Engineering (Synthetic Sample Profile)"
+    }
+  },
+  "applications": [
+    {
+      "id": "app-001",
+      "user_id": "usr-001",
+      "job_title": "Junior Software Developer",
+      "company": "Sample Tech PLC",
+      "saved_at": "2026-12-06T12:00:00Z",
+      "matched_skills": ["Python", "JavaScript", "Git"],
+      "tailored_resume": "DEMO JOB SEEKER — Junior Software Engineer\nTarget Role: Junior Software Developer at Sample Tech PLC\nMatched Skills: Python, JavaScript, Git"
+    }
+  ]
+}
