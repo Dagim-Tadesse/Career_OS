@@ -5,7 +5,7 @@
 | **CI ID** | `COS-DOC-005` |
 | **Title** | Baseline Record – BL1 |
 | **Version** | `0.1` |
-| **Status** | Draft |
+| **Status** | Baselined |
 | **Author** | Configuration Manager |
 | **Date** | 2026-12-06 |
 
@@ -17,8 +17,8 @@
 | --- | --- |
 | **Baseline ID and name** | `BL1` – Repository setup, initial documents and CI list |
 | **Git tag** | `BL1` |
-| **Commit hash** | `[fill in after tagging BL1 on main]` |
-| **Date established** | `[fill in after tagging]` |
+| **Commit hash** | `f09f565a2a898f556d387ce2200434a6485f5d48` |
+| **Date established** | `2026-12-06` |
 | **Established by / approved by** | Configuration Manager / Project Manager |
 | **CRs included** | None |
 | **Related release** | None (first release is `v1.0`) |
