@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Career OS – Login</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="auth-container">
+    <section class="card">
+      <h1>Career OS</h1>
+      <p class="subtitle">Personal Career System Prototype (v1.0)</p>
+
+      <form id="login-form">
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="demo@careeros.local" />
+        </div>
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password" placeholder="Enter password" />
+        </div>
+        <button type="submit" class="btn">Sign In</button>
+      </form>
+
+      <div id="login-error" class="alert alert-error hidden"></div>
+
+      <p class="subtitle" style="margin-top: 1.25rem; margin-bottom: 0;">
+        Demo account: <code>demo@careeros.local</code> / <code>demo123</code>
+      </p>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+  <script>
+    const form = document.getElementById("login-form");
+    const errorBox = document.getElementById("login-error");
+
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      errorBox.classList.add("hidden");
+
+      const email = document.getElementById("email").value.trim();
+      const password = document.getElementById("password").value;
+
+      try {
+        const result = await apiRequest("/api/login", "POST", { email, password });
+        setCurrentUser(result.user);
+        window.location.href = "dashboard.html";
+      } catch (err) {
+        errorBox.textContent = err.message || "Invalid credentials";
+        errorBox.classList.remove("hidden");
+      }
+    });
+  </script>
+</body>
+</html>
