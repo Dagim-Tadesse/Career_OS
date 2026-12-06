@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Career OS – Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">CAREER OS</div>
+    <div class="user-bar">
+      <span id="user-label"></span>
+      <button type="button" class="btn btn-secondary" onclick="logout()">Logout</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Module Dashboard</h1>
+    <p class="subtitle">Select a module to continue. Only the Resume Generator is active in this prototype.</p>
+
+    <section class="grid">
+      <article class="card">
+        <span class="badge badge-active">Active</span>
+        <h2>Resume Generator</h2>
+        <p class="subtitle">Paste a job description, generate a tailored resume from your stored profile, and save the application.</p>
+        <a href="resume.html" class="btn">Open Module &rarr;</a>
+      </article>
+
+      <article class="card">
+        <span class="badge badge-planned">Placeholder</span>
+        <h2>Career Profile</h2>
+        <p class="subtitle">Store and edit your base work experience, education, and skills.</p>
+        <button type="button" class="btn btn-disabled" disabled>Coming Soon</button>
+      </article>
+
+      <article class="card">
+        <span class="badge badge-planned">Placeholder</span>
+        <h2>Application Tracker</h2>
+        <p class="subtitle">Track submitted applications and interview progress across roles.</p>
+        <button type="button" class="btn btn-disabled" disabled>Coming Soon</button>
+      </article>
+
+      <article class="card">
+        <span class="badge badge-planned">Placeholder</span>
+        <h2>Interview Prep</h2>
+        <p class="subtitle">Review tailored talking points linked to each submitted resume.</p>
+        <button type="button" class="btn btn-disabled" disabled>Coming Soon</button>
+      </article>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+  <script>
+    requireAuth();
+  </script>
+</body>
+</html>
