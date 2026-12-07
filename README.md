@@ -6,15 +6,6 @@ Career OS is a lightweight prototype built for the **Software Configuration Mana
 
 > **Note:** The primary focus of this repository is demonstrating **SCM processes** (CI identification, naming/versioning conventions, Git branching & PR reviews, Change Requests, Baselines `BL1`/`BL2`, Releases `v1.0`/`v1.1`, and PCA/FCA audits), rather than production software complexity.
 
-## Team Members & Roles
-
-| Name | Role |
-| --- | --- |
-| Biniyam Cheru | Fullstack Developer |
-| Bitsuan Abate | Fullstack Developer |
-| Dagim Tadesse | Fullstack Developer |
-| Natnael Bacha | Fullstack Developer |
-
 ## Repository Structure
 
 ```text
