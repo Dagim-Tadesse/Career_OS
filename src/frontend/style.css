@@ -209,3 +209,12 @@ textarea {
 .list-item:first-child {
   border-top: none;
 }
+
+.site-footer {
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.85rem;
+  padding: 1.5rem 1.25rem;
+  border-top: 1px solid var(--border);
+  margin-top: 2rem;
+}
