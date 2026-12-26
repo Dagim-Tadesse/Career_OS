@@ -70,6 +70,16 @@
       feedback.className = `alert ${isError ? "alert-error" : "alert-success"}`;
     }
 
+    async function updateStatus(appId, status) {
+      try {
+        await apiRequest("/api/applications/status", "POST", { id: appId, status });
+        showFeedback(`Updated status to ${status}.`);
+        await loadApplications();
+      } catch (err) {
+        showFeedback(err.message, true);
+      }
+    }
+
     async function loadApplications() {
       if (!currentUser) return;
       const data = await apiRequest(`/api/applications?user_id=${encodeURIComponent(currentUser.id)}`);
@@ -83,9 +93,16 @@
           (app) => `
           <div class="list-item">
             <strong>${app.job_title}</strong> at ${app.company}
-            <div class="subtitle" style="margin-bottom: 0;">
+            <span class="badge badge-active" style="margin-left: 0.5rem;">${app.status || "Applied"}</span>
+            <div class="subtitle" style="margin-bottom: 0.35rem;">
               Saved: ${app.saved_at} | Matched skills: ${(app.matched_skills || []).join(", ")}
             </div>
+            <label style="display:inline; font-weight:500;">Status: </label>
+            <select style="width:auto; padding:0.25rem 0.5rem;" onchange="updateStatus('${app.id}', this.value)">
+              ${["Applied", "Interview", "Rejected"]
+                .map((s) => `<option value="${s}" ${(app.status || "Applied") === s ? "selected" : ""}>${s}</option>`)
+                .join("")}
+            </select>
           </div>`
         )
         .join("");
