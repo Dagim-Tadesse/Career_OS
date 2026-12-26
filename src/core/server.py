@@ -11,6 +11,7 @@ from application_service import (
     get_profile,
     list_applications,
     save_application,
+    update_application_status,
 )
 from resume_generator import generate_tailored_resume
 
@@ -110,6 +111,7 @@ class CareerOSHandler(SimpleHTTPRequestHandler):
             company = payload.get("company", "").strip()
             matched_skills = payload.get("matched_skills", [])
             tailored_resume = payload.get("tailored_resume", "")
+            status = payload.get("status", "Applied")
 
             if not user_id or not job_title or not company or not tailored_resume:
                 self._send_json(
@@ -118,10 +120,28 @@ class CareerOSHandler(SimpleHTTPRequestHandler):
                 )
                 return
 
-            record = save_application(
-                user_id, job_title, company, matched_skills, tailored_resume
-            )
+            try:
+                record = save_application(
+                    user_id, job_title, company, matched_skills, tailored_resume, status=status
+                )
+            except ValueError as exc:
+                self._send_json(HTTPStatus.BAD_REQUEST, {"error": str(exc)})
+                return
             self._send_json(HTTPStatus.CREATED, {"application": record})
+            return
+
+        if self.path == "/api/applications/status":
+            app_id = payload.get("id", "")
+            status = payload.get("status", "")
+            try:
+                updated = update_application_status(app_id, status)
+            except ValueError as exc:
+                self._send_json(HTTPStatus.BAD_REQUEST, {"error": str(exc)})
+                return
+            if not updated:
+                self._send_json(HTTPStatus.NOT_FOUND, {"error": "Application not found"})
+                return
+            self._send_json(HTTPStatus.OK, {"application": updated})
             return
 
         self._send_json(HTTPStatus.NOT_FOUND, {"error": "Endpoint not found"})
