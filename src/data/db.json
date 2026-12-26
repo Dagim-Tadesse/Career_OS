@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "users": [
     {
       "id": "usr-001",
@@ -46,6 +46,7 @@
       "user_id": "usr-001",
       "job_title": "Junior Software Developer",
       "company": "Sample Tech PLC",
+      "status": "Applied",
       "saved_at": "2026-12-06T12:00:00Z",
       "matched_skills": ["Python", "JavaScript", "Git"],
       "tailored_resume": "DEMO JOB SEEKER — Junior Software Engineer\nTarget Role: Junior Software Developer at Sample Tech PLC\nMatched Skills: Python, JavaScript, Git"

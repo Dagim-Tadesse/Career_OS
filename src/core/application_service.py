@@ -6,6 +6,7 @@ from pathlib import Path
 
 
 DEFAULT_DB_PATH = Path(__file__).resolve().parents[1] / "data" / "db.json"
+VALID_STATUSES = ("Applied", "Interview", "Rejected")
 
 
 def load_db(db_path: Path = DEFAULT_DB_PATH) -> dict:
@@ -58,9 +59,13 @@ def save_application(
     company: str,
     matched_skills: list[str],
     tailored_resume: str,
+    status: str = "Applied",
     db_path: Path = DEFAULT_DB_PATH,
 ) -> dict:
     """Append a saved application to db.json and return the new record."""
+    if status not in VALID_STATUSES:
+        raise ValueError(f"Invalid status: {status}")
+
     db = load_db(db_path)
     applications = db.setdefault("applications", [])
     new_record = {
@@ -68,6 +73,7 @@ def save_application(
         "user_id": user_id,
         "job_title": job_title,
         "company": company,
+        "status": status,
         "saved_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "matched_skills": matched_skills,
         "tailored_resume": tailored_resume,
@@ -75,3 +81,21 @@ def save_application(
     applications.append(new_record)
     save_db(db, db_path)
     return new_record
+
+
+def update_application_status(
+    app_id: str,
+    status: str,
+    db_path: Path = DEFAULT_DB_PATH,
+) -> dict | None:
+    """Update the status of a saved application in db.json."""
+    if status not in VALID_STATUSES:
+        raise ValueError(f"Invalid status: {status}")
+
+    db = load_db(db_path)
+    for app in db.get("applications", []):
+        if app.get("id") == app_id:
+            app["status"] = status
+            save_db(db, db_path)
+            return app
+    return None
