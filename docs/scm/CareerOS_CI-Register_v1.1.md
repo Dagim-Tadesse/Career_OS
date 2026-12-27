@@ -44,6 +44,6 @@ This register updates the baseline inventory from `CareerOS_CID_v2.0.docx` to re
 | `COS-DOC-006` | Release notes `v1.0` | Documentation | `releases/release-notes-v1.0.md` | Doc & Release Manager | `1.0` | `v1.0` | Baselined |
 | `COS-DOC-007` | Release notes `v1.1` | Documentation | `releases/release-notes-v1.1.md` | Doc & Release Manager | `1.1` | `v1.1` | Approved |
 | `COS-DOC-008` | User guide | Documentation | `docs/user/CareerOS_UserGuide_v0.2.md` | Doc & Release Manager | `0.2` | `v1.0` | Baselined |
-| `COS-DOC-009` | Configuration audit report (PCA and FCA) | Documentation | `docs/reports/CareerOS_AuditReport_v1.0.md` | QA (Bitsu) / CM | `1.0` | `Final` | Planned |
-| `COS-DOC-010` | Final project report | Documentation | `docs/reports/CareerOS_FinalReport_v1.0.md` | Project Manager (Nati) | `1.0` | `Final` | Planned |
+| `COS-DOC-009` | Configuration audit report (PCA and FCA) | Documentation | `docs/reports/CareerOS_AuditReport_v1.0.md` | QA (Bitsu) / CM | `1.0` | `Final` | Approved |
+| `COS-DOC-010` | Final project report | Documentation | `docs/reports/CareerOS_FinalReport_v1.0.md` | Project Manager (Nati) / CM | `1.0` | `Final` | Approved |
 | `COS-DOC-011` | SCM Tool Identification and Demonstration Report | Documentation | `docs/scm/Career OS SCM Tool Identification and Demonstration Report.pdf` | Team (Group 9) | `1.0` | `v1.0` | Baselined |
