@@ -22,7 +22,7 @@
 | **Established by / approved by** | Configuration Manager (Dagim Tadesse) / Project Manager (Natnael Bacha) & QA (Bitsuan Abate) |
 | **CRs included** | `CR-001` (PR #14), `CR-002` (PR #18), `CR-003` (PR #16) |
 | **Related release** | `v1.1` |
-| **Known issues** | Non-core dashboard modules remain placeholders per prototype scope; historical `PR #4` commits in `main` ancestry retain tool `Co-Authored-By` trailers (noted in PCA). |
+| **Known issues** | Non-core dashboard modules remain placeholders per prototype scope. |
 | **Audit status** | Verified (`7/7` unit tests, `5/5` HTTP checks; formal PCA/FCA in `COS-DOC-009`) |
 
 ## Key Configuration Items at BL2
