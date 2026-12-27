@@ -42,6 +42,7 @@
         <h2>Tailored Resume Output</h2>
         <div id="resume-output" class="output-box"></div>
         <button type="button" id="save-btn" class="btn">Save Application</button>
+        <button type="button" id="copy-btn" class="btn btn-secondary" style="margin-left: 0.5rem;">Copy Resume as Text</button>
       </div>
     </section>
 
@@ -151,6 +152,18 @@
     });
 
     loadApplications();
+  </script>
+  <script>
+    document.getElementById("copy-btn").addEventListener("click", async () => {
+      const text = resumeOutput.textContent.trim();
+      if (!text) return;
+      try {
+        await copyTextToClipboard(text);
+        showFeedback("Tailored resume copied to clipboard.");
+      } catch (err) {
+        showFeedback("Could not copy resume text.", true);
+      }
+    });
   </script>
 </body>
 </html>
