@@ -17,13 +17,13 @@
 | --- | --- |
 | **Baseline ID and name** | `BL2` – Working prototype and CR fixes |
 | **Git tag** | `BL2` (points to the same commit on `main` as `v1.1`) |
-| **Commit hash** | `[fill in right after tagging BL2 on main]` |
+| **Commit hash** | `e7cbb203c12c703119ba8d482c24f372cb720a26` |
 | **Date established** | `2026-12-27` |
 | **Established by / approved by** | Configuration Manager (Dagim Tadesse) / Project Manager (Natnael Bacha) & QA (Bitsuan Abate) |
 | **CRs included** | `CR-001` (PR #14), `CR-002` (PR #18), `CR-003` (PR #16) |
 | **Related release** | `v1.1` |
 | **Known issues** | Non-core dashboard modules remain placeholders per prototype scope. |
-| **Audit status** | Verified (`7/7` unit tests, `5/5` HTTP checks; formal PCA/FCA in `COS-DOC-009`) |
+| **Audit status** | Passed — PCA & FCA complete (`docs/reports/CareerOS_AuditReport_v1.0.md`) |
 
 ## Key Configuration Items at BL2
 
