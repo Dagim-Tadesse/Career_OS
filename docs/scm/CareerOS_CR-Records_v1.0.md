@@ -47,7 +47,7 @@
 | **Impact (effort, other CIs, risk)** | Low effort (~25 lines); frontend-only plus User Guide update; low risk. |
 | **CCB decision and date** | Approved (`@Dagim-Tadesse`) / 2026-12-27 |
 | **Assigned to / Branch** | Binyam Cheru Debebe / `cr/CR-002-copy-resume` |
-| **Pull request** | PR #18 (`5cb35a5`), commit `473b5a5` |
+| **Pull request** | PR #18 (`109b95b`), commit `56e6f16` |
 | **Verification result** | Passed (`test_cr002_copy.py`: 2/2 tests passed; `#copy-btn` verified in `GET /resume.html`) |
 | **Closed date** | 2026-12-27 |
 
@@ -68,6 +68,6 @@
 | **Impact (effort, other CIs, risk)** | Moderate effort; JSON `schema_version` bumped from `1` to `2`; low risk with backward default. |
 | **CCB decision and date** | Approved (`@Dagim-Tadesse`) / 2026-12-26 |
 | **Assigned to / Branch** | Natnael Bacha / `cr/CR-003-application-status` |
-| **Pull request** | PR #16 (`a2fbbe0`), commit `3879d0d` |
+| **Pull request** | PR #16 (`3d90fa7`), commit `d4eff8d` |
 | **Verification result** | Passed (`test_cr003_status.py`: 2/2 tests passed; `GET /api/applications` returned `"status": "Applied"`) |
 | **Closed date** | 2026-12-26 |
